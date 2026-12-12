@@ -26,4 +26,5 @@ def convert_currency():
         print(f"❌ Error: {e}")
 
 # Run the function
-convert_currency()
+if __name__ == "__main__":
+    convert_currency()
